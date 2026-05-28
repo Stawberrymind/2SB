@@ -1,0 +1,16 @@
+﻿No.,Quantity,Description,Part Number,Proudct Link,Cost,Total
+1,9,100nF capacitor,0805B104K500NT,https://jlcpcb.com/partdetail/39123-0805B104K500NT/C38141,0.01,0.09
+2,1,1uF capacitor,CGA0402X5R105K100GT,https://jlcpcb.com/partdetail/HRE-CGA0402X5R105K100GT/C7503520,0.01,0.01
+3,1,10uF capacitor,CGA0805X5R106K500MT,https://jlcpcb.com/partdetail/HRE-CGA0805X5R106K500MT/C6119889,0.07,0.07
+4,2,1N4007 diode,1N4007,https://jlcpcb.com/partdetail/TWGMC-1N4007/C727081,0.01,0.02
+5,1,GZ1608D601TF ferrite bead,GZ1608D601TF,https://jlcpcb.com/partdetail/Sunlord-GZ1608D601TF/C1002,0.02,0.02
+6,1,330Ω resistor,FRC0603J331 TS,https://jlcpcb.com/partdetail/FOJAN-FRC0603J331TS/C2907152,0.01,0.01
+7,2,10kΩ resistor,RC0603JR-0710KL,https://jlcpcb.com/partdetail/YAGEO-RC0603JR0710KL/C99198,0.01,0.02
+8,2,5.1kΩ resistor,FRC0402F5101TS,https://jlcpcb.com/partdetail/FOJAN-FRC0402F5101TS/C2906874,0.01,0.02
+9,1,MSK12C02 switch,MSK12C02,https://jlcpcb.com/partdetail/SHOUHAN-MSK12C02/C431540,0.06,0.06
+10,1,AMS1117-3.3 regulator,AMS1117-3.3,http://jlcpcb.com/partdetail/Advanced_MonolithicSystems-AMS1117_33/C6186,0.2,0.2
+11,1,AU6989SN-GT USB Controlller chip,AU6989SN-GT-GHL 48,https://www.aliexpress.com/i/32919101663.html,13.88,13.88
+12,2,K9G8G08U0M NAND Flash Chip,K9G8G08U0M,https://www.aliexpress.us/item/3256808331719921.html?spm=a2g0o.productlist.main.1.43cchIAghIAgXK&algo_pvid=7ba7b180-8689-47f0-a4f1-5e40a0fcb9a6&algo_exp_id=7ba7b180-8689-47f0-a4f1-5e40a0fcb9a6-0&pdp_ext_f=%7B%22order%22%3A%22-1%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21USD%2125.30%2124.03%21%21%2125.30%2124.03%21%40210123bc17798972827931284ee4b1%2112000045525602445%21sea%21US%210%21ABX%211%210%21n_tag%3A-29910%3Bd%3A3e9ae7c8%3Bm03_new_user%3A-29895&curPageLogUid=ZV1Nltt0lMXf&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005008518034673%7C_p_origin_prod%3A,24.03,24.03
+13,1,USB TYPE-C 24P-GTJB 040 Male connector,TYPE-C 24P-GTJB 040,https://jlcpcb.com/partdetail/SHOUHAN-TYPE_C_24P_GTJB040/C3151751,0.136,0.136
+14,2,M1.6 X 5mm Phillips Round head Screw,-,https://onlyscrews.in/products/m1-6-x-5mm-phillips-round-head-laptop-and-mobile-screw-dia-1-6mm-length-5mm,0.067,0.134
+Total,,,,,,38.7
