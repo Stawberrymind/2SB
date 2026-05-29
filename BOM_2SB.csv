@@ -1,4 +1,4 @@
-﻿No.,Quantity,Description,Part Number,Proudct Link,Cost,Total(USD
+﻿No.,Quantity,Description,Part Number,Proudct Link,Cost,Total(USD)
 1,9,100nF capacitor,0805B104K500NT,https://jlcpcb.com/partdetail/39123-0805B104K500NT/C38141,0.01,0.09
 2,1,1uF capacitor,CGA0402X5R105K100GT,https://jlcpcb.com/partdetail/HRE-CGA0402X5R105K100GT/C7503520,0.01,0.01
 3,1,10uF capacitor,CGA0805X5R106K500MT,https://jlcpcb.com/partdetail/HRE-CGA0805X5R106K500MT/C6119889,0.07,0.07
@@ -13,4 +13,5 @@
 12,2,K9G8G08U0M NAND Flash Chip,K9G8G08U0M,https://www.aliexpress.us/item/3256808331719921.html?spm=a2g0o.productlist.main.1.43cchIAghIAgXK&algo_pvid=7ba7b180-8689-47f0-a4f1-5e40a0fcb9a6&algo_exp_id=7ba7b180-8689-47f0-a4f1-5e40a0fcb9a6-0&pdp_ext_f=%7B%22order%22%3A%22-1%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21USD%2125.30%2124.03%21%21%2125.30%2124.03%21%40210123bc17798972827931284ee4b1%2112000045525602445%21sea%21US%210%21ABX%211%210%21n_tag%3A-29910%3Bd%3A3e9ae7c8%3Bm03_new_user%3A-29895&curPageLogUid=ZV1Nltt0lMXf&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005008518034673%7C_p_origin_prod%3A,24.03,24.03
 13,1,USB TYPE-C 24P-GTJB 040 Male connector,TYPE-C 24P-GTJB 040,https://jlcpcb.com/partdetail/SHOUHAN-TYPE_C_24P_GTJB040/C3151751,0.136,0.136
 14,2,M1.6 X 5mm Phillips Round head Screw,-,https://onlyscrews.in/products/m1-6-x-5mm-phillips-round-head-laptop-and-mobile-screw-dia-1-6mm-length-5mm,0.067,0.134
-Total,,,,,,$38.7
+15,5,FR4-4 Layer PCB (JLCPCB),-,https://cart.jlcpcb.com/quote?fileId=3d84047a8b8a45e1b671f09b1433934b&uuid=7fa04cc70a47489fbc5a75f23b06aa7f&achieveDate=72&eadLink=2&electropolishingOnlyNo=no&from=eda-pro,7.1,7.1
+Total,,,,,,45.8
