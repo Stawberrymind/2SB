@@ -101,17 +101,20 @@ Please note, if you have any issues with this step, feel free to contact me Aara
 ## Setting up the case
 Now put the set-up PCB into the Bottom case, aligning it with the USB- C slot and the screw holes in the bottom case, then we screw in two M1.6 x 5 mm Phillips Round head Screws, make sure you don't screw them in all the way; gently screw them in till the board seems secured. Now put the top case on and tada! You now have a two-in-one working USB Drive! 
 ## Files
-my-project/
-
-├── src/
-
-│   ├── index.js
-
-│   └── styles.css
-
-├── package.json
-
-└── README.md
+.
+└── Edit me to generate/
+    └── 2SB/
+        ├── CAD_Files/
+        │   ├── 2SB_Case.f3d
+        │   ├── 2SB_Case.step
+        │   ├── 2SB_Fully_Assembled.f3z
+        │   └── 2SB_Fully_Assembled.step
+        ├── PCB_Files/
+        │   ├── 2SB_Gerber.zip
+        │   └── 2SB_Source.epro
+        ├── 2SB_BOM.csv
+        ├── 2SB_Zine.pdf
+        └── README.md
 ## Datasheets
 AU6989SN-GT-http://am.adianshi.com:6805/%E5%BC%80%E5%8D%A1%E8%BD%AF%E4%BB%B6/%E6%96%87%E6%A1%A3/au6989sn.pdf
 
