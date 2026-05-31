@@ -1,3 +1,5 @@
+<img width="1328" height="698" alt="assembled_front" src="https://github.com/user-attachments/assets/02c5c0b2-f414-42b0-a0ee-116a6420ad8f" />
+
 
 # 2SB- Dual Content Hardware Switched USB-C Drive.
 
@@ -14,7 +16,10 @@ To understand how it works, let's first understand the components of a Flash Dri
 
 So here, what really is happening is that we have two Independent Samsung NAND Flash chips (8 GB each), and both of them share the same data bus (shared connection highway) to the Alcor USB Controller. And there is a switch, a sliding switch, which controls which Chip's "CE Pin" is active; meanwhile, the other one gets pulled to LOW, meaning inactive, so the active chip responds to the commands from the Controller!
 So this eliminates software partitions, just simple hardware magic!
+
 Refer to this flowchart for a better understanding!
+<img width="1479" height="314" alt="flowchart" src="https://github.com/user-attachments/assets/f9bbd98a-b78f-469c-95e7-b6c0e30a17fa" />
+
 
 ## Why did I make it?
 Honestly, I recently got into the world of Linux distros, and I started carrying 3 USB Drives in my bag at all times of distros, documents, tools, and it got really annoying because I didn't know which was which, and I just wondered if I could get rid of the hassle and have 2 USB drives in the format of one and I could switch between them. I did a bit of research and realised partitions exist; however, for someone who doesn't wanna go through the hassle of that, a physical switch seemed like the best alternative. Then I went to see if I could buy it online, but nothing like that was available, so I built it for myself <3
