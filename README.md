@@ -1,4 +1,5 @@
-<img width="1328" height="698" alt="assembled_front" src="https://github.com/user-attachments/assets/02c5c0b2-f414-42b0-a0ee-116a6420ad8f" />
+
+<img width="996" height="523" alt="assembled" src="https://github.com/user-attachments/assets/e2d8d44a-4c2f-40f1-989e-8c61c265166f" />
 
 
 # 2SB- Dual Content Hardware Switched USB-C Drive.
@@ -11,18 +12,20 @@
 To understand how it works, let's first understand the components of a Flash Drive (oversimplified);
 
 1. A port- to connect to a device (USB-C).
-2. USB Controller Chip, which controls the flash chips (Alcor AU6989SN-GT).
-3. NAND Flashes- The little storage chips that actually store the data (Samsung K9G8G08U0M).
+2. USB Controller Chip- which controls the flash chips (Alcor AU6989SN-GT).
+3. NAND Flash- The little storage chips that actually store the data (Samsung K9G8G08U0M).
 
 So here, what really is happening is that we have two Independent Samsung NAND Flash chips (8 GB each), and both of them share the same data bus (shared connection highway) to the Alcor USB Controller. And there is a switch, a sliding switch, which controls which Chip's "CE Pin" is active; meanwhile, the other one gets pulled to LOW, meaning inactive, so the active chip responds to the commands from the Controller!
 So this eliminates software partitions, just simple hardware magic!
 
 Refer to this flowchart for a better understanding!
-<img width="1479" height="314" alt="flowchart" src="https://github.com/user-attachments/assets/f9bbd98a-b78f-469c-95e7-b6c0e30a17fa" />
+
+<img width="1479" height="314" alt="flowchart" src="https://github.com/user-attachments/assets/fa5b632c-01ee-4132-a432-1265211e547f" />
+
 
 
 ## Why did I make it?
-Honestly, I recently got into the world of Linux distros, and I started carrying 3 USB Drives in my bag at all times of distros, documents, tools, and it got really annoying because I didn't know which was which, and I just wondered if I could get rid of the hassle and have 2 USB drives in the format of one and I could switch between them. I did a bit of research and realised partitions exist; however, for someone who doesn't wanna go through the hassle of that, a physical switch seemed like the best alternative. Then I went to see if I could buy it online, but nothing like that was available, so I built it for myself <3
+Honestly, I recently got into the world of Linux distros, and I started carrying 3 USB Drives in my bag at all times of distros, documents, tools, and it got really annoying because I didn't know which was which, and I just wondered if I could get rid of the hassle and have 2 USB drives in the format of one and I could switch between them. I did a bit of research and realised partitions exist; however, for someone who doesn't wanna go through the hassle of that, a physical switch seemed like the best alternative. Then I went to see if I could buy it online, but nothing like that was available, so I built it for myself!
 
 ## Components Required for the Build
 I have listed everything in the project; you can find the same in the BOM!
@@ -49,17 +52,22 @@ NOTE: This is just a list of the parts. For the actual links to purchase and mor
 | 13    | 1        | USB TYPE-C 24P-GTJB 040 Male connector | TYPE-C 24P-GTJB 040 | 0.136 | 0.136      |
 | 14    | 2        | M1.6 X 5mm Phillips Round head Screw   | -                   | 0.067 | 0.134      |
 | 15    | 5        | FR4-4 Layer PCB (JLCPCB)               | -                   | 7.1   | 7.1        |
-| Total |          |                                        |                     |       | 45.8       |
+| Total |          |                                        |                     |       | 45.8  USD     |
 
 
 ## PCB and Schematic
 I designed it in EasyEDA, you can find the gerber files in the repo, the schematic is:
+<img width="538" height="377" alt="schematic" src="https://github.com/user-attachments/assets/726a020e-2261-4592-b1f5-050e3ea1c15d" />
 
 And the PCB is a 4-layer PCB with a ground plane as layer 4:
+<img width="718" height="395" alt="pcb" src="https://github.com/user-attachments/assets/a3b2449e-d9ab-441a-815e-f1879beeb797" />
 
 3D Render of the PCB:
+<img width="1080" height="497" alt="pcb_3d" src="https://github.com/user-attachments/assets/5a136b9a-46cc-4e30-8931-a92c8ca462f4" />
+
 ## Case
 Top and bottom view of the Case:
+<img width="2000" height="636" alt="case_back_front" src="https://github.com/user-attachments/assets/43934ada-d849-429c-a3ae-1a26fa74798f" />
 
 The case features a Snap-Fit design, so you just have to press the top and bottom together. The only time you need screws is to screw the PCB into the bottom case to hold it in place!
 
@@ -105,9 +113,11 @@ Now everything should be done :)
 Please note, if you have any issues with this step, feel free to contact me Aarav Kohli at aaravkohli9@gmail.com 
 ## Setting up the case
 Now put the set-up PCB into the Bottom case, aligning it with the USB- C slot and the screw holes in the bottom case, then we screw in two M1.6 x 5 mm Phillips Round head Screws, make sure you don't screw them in all the way; gently screw them in till the board seems secured. Now put the top case on and tada! You now have a two-in-one working USB Drive! 
+<img width="640" height="636" alt="case_screws" src="https://github.com/user-attachments/assets/15df8a7f-574f-4bc2-a3be-a90ad1e0b7a1" />
+
 ## Files
-.
-└── Edit me to generate/
+
+```text
     └── 2SB/
         ├── CAD_Files/
         │   ├── 2SB_Case.f3d
@@ -120,9 +130,19 @@ Now put the set-up PCB into the Bottom case, aligning it with the USB- C slot an
         ├── 2SB_BOM.csv
         ├── 2SB_Zine.pdf
         └── README.md
+        └── Assets/
+        
+```   
+
+
 ## Datasheets
 AU6989SN-GT-http://am.adianshi.com:6805/%E5%BC%80%E5%8D%A1%E8%BD%AF%E4%BB%B6/%E6%96%87%E6%A1%A3/au6989sn.pdf
 
 K9F1G08U0E-https://www.alldatasheet.com/datasheet-pdf/view/1132608/SAMSUNG/K9F1G08U0E.html
 
 AlcorMP-https://www.usbdev.ru/files/alcor/alcormp/
+
+## Zine
+<img width="1410" height="2000" alt="zine" src="https://github.com/user-attachments/assets/0b0ad288-0bad-4b84-b21d-be3f43604880" />
+
+
